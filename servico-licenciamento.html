@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Realizar o Licenciamento Anual — Portal Trânsito (protótipo acadêmico)</title>
+  <meta name="description" content="Carta de serviço do licenciamento anual no protótipo acadêmico. Não é um site oficial.">
+  <meta name="robots" content="noindex">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/prefs.js"></script>
+</head>
+<body>
+  <nav class="a11y-bar" aria-label="Barra de acessibilidade">
+    <div class="container a11y-bar-in">
+      <ul class="atalhos">
+        <li><a href="#conteudo" data-atalho="1" aria-keyshortcuts="Alt+1">Ir para o conteúdo <kbd aria-hidden="true">1</kbd></a></li>
+        <li><a href="#menu-principal" data-atalho="2" aria-keyshortcuts="Alt+2">Ir para o menu <kbd aria-hidden="true">2</kbd></a></li>
+        <li><a href="#rodape" data-atalho="3" aria-keyshortcuts="Alt+3">Ir para o rodapé <kbd aria-hidden="true">3</kbd></a></li>
+        <li><button type="button" class="bar-switch" role="switch" aria-checked="false" data-pref="contraste" data-atalho="4" aria-keyshortcuts="Alt+4"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8.5"/><path d="M12 3.5v17a8.5 8.5 0 0 0 0-17z" fill="currentColor"/></svg>Alto contraste <kbd aria-hidden="true">4</kbd><span class="state" aria-hidden="true">Desativado</span></button></li>
+      </ul>
+      <p class="atalhos-dica">Teclas de atalho: <kbd>Alt</kbd> + número <span class="mac">(no Mac, <kbd>Option</kbd> + número)</span></p>
+    </div>
+  </nav>
+  <div class="proto-banner" role="note" aria-label="Aviso sobre este site">
+    <div class="container"><p><strong>Protótipo acadêmico (UNIFESP).</strong> Redesign acessível feito para estudo, com layout inspirado no portal do DETRAN-SP. Não é o site oficial e não presta nenhum serviço.</p></div>
+  </div>
+  <header class="site-header">
+    <div class="container header-bar" style="position:relative">
+      <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Menu" data-menu-toggle><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span><b>Portal</b><span class="light"> Trânsito</span><span class="visually-hidden"> — página inicial do protótipo</span></span></a>
+      <nav class="main-nav" id="menu-principal" aria-label="Menu principal" data-open="false">
+        <ul>
+          <li class="nav-item mega-item">
+            <button type="button" class="nav-btn" aria-expanded="false" aria-controls="mega-servicos">Serviços <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="mega" id="mega-servicos" hidden><div><h3 id="mg-0"><span class="ico-box"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5zM5 12h14"/><circle cx="8" cy="15" r=".8"/><circle cx="16" cy="15" r=".8"/><path d="M6 17v2M18 17v2"/></svg></span>Veículos</h3><ul aria-labelledby="mg-0"><li><a href="#" data-sim>Emplacar Veículo 0 km</a></li><li><a href="#" data-sim>Transferir Veículo</a></li><li><a href="#" data-sim>Consultar Débitos e Restrições</a></li><li><a href="servico-licenciamento.html">Realizar o Licenciamento Anual</a></li><li><a href="#" data-sim>Solicitar Placa do Veículo</a></li><li><a href="#" data-sim>Imprimir Licenciamento Digital - Pessoa Jurídica</a></li><li><a class="all" href="#" data-sim>Acessar Todos <span class="visually-hidden">os serviços de Veículos</span></a></li></ul></div><div><h3 id="mg-1"><span class="ico-box"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><circle cx="8.5" cy="11" r="2"/><path d="M13 10h5M13 14h5M6 16h5"/></svg></span>Habilitação</h3><ul aria-labelledby="mg-1"><li><a href="#" data-sim>Renovar CNH</a></li><li><a href="#" data-sim>Imprimir CNH</a></li><li><a href="#" data-sim>Solicitar CNH Definitiva</a></li><li><a href="#" data-sim>Iniciar Primeira Habilitação</a></li><li><a href="#" data-sim>Agendar ou Cancelar Exame Prático de Direção Veicular</a></li><li><a href="#" data-sim>Agendar ou Cancelar Exame Teórico</a></li><li><a class="all" href="#" data-sim>Acessar Todos <span class="visually-hidden">os serviços de Habilitação</span></a></li></ul></div><div><h3 id="mg-2"><span class="ico-box"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 4 6v6c0 4.5 3.5 8 8 9 4.5-1 8-4.5 8-9V6z"/></svg></span>Infrações</h3><ul aria-labelledby="mg-2"><li><a href="#" data-sim>Serviços de Infrações</a></li><li><a href="#" data-sim>Apresentar Defesa Prévia da Autuação</a></li><li><a href="#" data-sim>Apresentar Recurso de Multa em 1ª Instância (Jari)</a></li><li><a href="#" data-sim>Indicar Real Condutor Infrator</a></li><li><a href="#" data-sim>Liberar Veículo</a></li><li><a href="#" data-sim>Protocolar Ordem Judicial</a></li><li><a class="all" href="#" data-sim>Acessar Todos <span class="visually-hidden">os serviços de Infrações</span></a></li></ul></div><div><h3 id="mg-3"><span class="ico-box"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m2 9 10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span>Educacional</h3><ul aria-labelledby="mg-3"><li><a href="#" data-sim>Realizar Especialização para Motofrete</a></li><li><a href="#" data-sim>Emitir Certidão de Cursos de Capacitação</a></li><li><a href="#" data-sim>Realizar Especialização para Mototáxi</a></li><li><a href="#" data-sim>Fazer Inscrição no Curso de Reciclagem</a></li><li><a href="#" data-sim>Solicitar Relatório de Aulas Teóricas e Práticas</a></li><li><a class="all" href="#" data-sim>Acessar Todos <span class="visually-hidden">os serviços de Educacional</span></a></li></ul></div></div>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false" aria-controls="dd-0">Informações <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="dropdown" id="dd-0" hidden><ul><li><a href="#" data-sim>Institucional</a></li><li><a href="#" data-sim>Canais de comunicação</a></li><li><a href="#" data-sim>Transparência</a></li><li><a href="#" data-sim>Leilões</a></li></ul></div>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false" aria-controls="dd-1">Dados <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="dropdown" id="dd-1" hidden><ul><li><a href="#" data-sim>Sinistros (Infosiga)</a></li><li><a href="#" data-sim>Veículos</a></li><li><a href="#" data-sim>Habilitação</a></li><li><a href="#" data-sim>Infrações</a></li></ul></div>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false" aria-controls="dd-2">Regulação <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="dropdown" id="dd-2" hidden><ul><li><a href="#" data-sim>Normas</a></li><li><a href="#" data-sim>Participação Social</a></li><li><a href="#" data-sim>Regulados</a></li><li><a href="#" data-sim>Credenciados</a></li></ul></div>
+          </li>
+          <li class="nav-item">
+            <button type="button" class="nav-btn" aria-expanded="false" aria-controls="dd-3">Educação <svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button>
+            <div class="dropdown" id="dd-3" hidden><ul><li><a href="#" data-sim>Educação para o Trânsito</a></li><li><a href="#" data-sim>Cursos e Capacitações</a></li><li><a href="#" data-sim>Escola Pública de Trânsito</a></li></ul></div>
+          </li>
+          <li class="nav-extra"><a class="nav-btn" href="#" data-open-panel="buscar">Buscar no portal</a></li>
+          <li class="nav-extra"><a class="nav-btn" href="#" data-open-panel="idioma">Idioma</a></li>
+          <li class="nav-extra"><a class="nav-btn" href="#" data-sim>Entrar com gov.br</a></li>
+        </ul>
+      </nav>
+      <div class="tools">
+        <button type="button" class="icon-btn" data-tool="buscar" aria-label="Buscar" aria-expanded="false" aria-controls="painel-buscar"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span class="tip" aria-hidden="true">Buscar</span></button>
+        <div class="panel" id="painel-buscar" role="region" aria-labelledby="t-busca" hidden>
+          <h2 id="t-busca">Buscar</h2>
+          <form class="search-form" role="search" data-search>
+            <label for="busca-topo">O que você procura?</label>
+            <input type="search" id="busca-topo" name="q" autocomplete="off">
+            <button type="submit" class="btn">Buscar</button>
+          </form>
+          <div data-results aria-live="polite"></div>
+        </div>
+        <button type="button" class="icon-btn" data-tool="idioma" aria-label="Idioma" aria-expanded="false" aria-controls="painel-idioma"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h9M8.5 3v2M6 5c.6 3 2.8 5.6 5.5 7M11 5c-.7 3.2-3.3 6.2-7 8"/><path d="m12 21 4-9 4 9M13.5 18h5"/></svg><span class="tip" aria-hidden="true">Idioma</span></button>
+        <div class="panel" id="painel-idioma" role="region" aria-labelledby="t-idioma" hidden>
+          <h2 id="t-idioma">Idioma</h2>
+          <p style="margin:.25rem .5rem .5rem">Português (Brasil) — idioma atual. A tradução automática não está disponível no protótipo.</p>
+        </div>
+        <button type="button" class="icon-btn" data-tool="acessibilidade" aria-label="Acessibilidade" aria-expanded="false" aria-controls="painel-acessibilidade"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="4" r="2"/><path d="M4.5 8.5 12 10l7.5-1.5M12 10v4.5m0 0L9 21m3-6.5 3 6.5"/></svg><span class="tip" aria-hidden="true">Acessibilidade</span></button>
+        <div class="panel" id="painel-acessibilidade" role="region" aria-labelledby="t-acess" hidden>
+          <h2 id="t-acess">Acessibilidade</h2>
+          <ul class="a11y-list">
+            <li><button type="button" class="a11y-item" data-font="+"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Aumentar fonte<span class="a11y-size" data-font-value>100%</span></button></li>
+            <li><button type="button" class="a11y-item" data-font="-"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/></svg>Diminuir fonte</button></li>
+            <li><button type="button" class="a11y-item" role="switch" aria-checked="false" data-pref="links"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Destacar links<span class="state" aria-hidden="true">Desativado</span></button></li>
+            <li><button type="button" class="a11y-item" data-reset><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4v6h6M4.5 15a8 8 0 1 0 1.9-8.3L4 10"/></svg>Restaurar padrão</button></li>
+          </ul>
+        </div>
+        <a class="login-btn" href="#" data-sim><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"/></svg>Entrar com gov.br</a>
+      </div>
+    </div>
+  </header>
+  <main id="conteudo" tabindex="-1">
+    <nav class="breadcrumb container" aria-label="Você está em"><ol><li><a class="home" href="index.html"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11 12 4l8 7v9h-5v-6H9v6H4z"/></svg><span class="visually-hidden">Início</span></a></li><li><a href="#" data-sim>Serviço</a></li><li><a href="#" data-sim>Veículos</a></li><li><span aria-current="page">Realizar o Licenciamento Anual</span></li></ol></nav>
+    <div class="container svc-grid">
+      <div>
+        <span class="badge">Serviço digital</span>
+        <div class="title-row"><a class="back-link" href="index.html" aria-label="Voltar para a página inicial"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m15 5-7 7 7 7"/></svg></a><h1>Realizar o Licenciamento Anual</h1></div>
+        <p class="svc-lead">Este serviço permite realizar o licenciamento anual do veículo, obrigatório para que ele possa circular legalmente. Durante a solicitação, você poderá consultar os débitos do veículo, realizar o pagamento e, após a quitação, emitir o Certificado de Registro e Licenciamento de Veículo (CRLV-e). Para iniciar, informe se o veículo é seu ou de outra pessoa e consulte os dados solicitados.</p>
+        <button type="button" class="btn btn-lg" data-open-dialog="dlg-login">Iniciar Serviço</button>
+      </div>
+      <div class="svc-art" aria-hidden="true"><div class="blob"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17h14v-5l-2-5H7l-2 5zM5 12h14"/><circle cx="8" cy="15" r=".8"/><circle cx="16" cy="15" r=".8"/><path d="M6 17v2M18 17v2"/></svg></div></div>
+    </div>
+    <div class="container svc-body">
+      <div class="notice-warn"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3 2 20h20z"/><path d="M12 9v5M12 17h.01"/></svg><div><p><strong>Você precisa fazer login com gov.br para continuar</strong></p><p>Ao iniciar o serviço, vamos redirecionar você para outra página.</p></div></div>
+      <div class="info-box">
+        <p class="info-title"><svg class="info-ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5h.01"/></svg><strong>Este serviço está disponível apenas para pessoa física</strong></p>
+        <ul>
+          <li>No momento, o licenciamento de veículos registrados em nome de pessoa jurídica não está disponível por este serviço.</li>
+          <li>Para pagar o licenciamento anual de veículos de pessoa jurídica, acesse o <a href="#" data-sim>portal da Secretaria da Fazenda</a> e realize o pagamento via Pix.</li>
+          <li>Após a quitação, o documento poderá ser emitido por meio do serviço <a href="#" data-sim>Imprimir Licenciamento Digital (CRLV-e)</a>.</li>
+        </ul>
+      </div>
+      <p class="inline-notice"><strong>Prefere atendimento por mensagem?</strong> Este serviço também pode ser realizado pelo WhatsApp, com a assistente virtual ISA. <a href="#" data-sim>Saiba como usar o atendimento por WhatsApp</a>.</p>
+      <h2>O que preciso saber antes de iniciar</h2>
+      <div class="acc"><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-0">Quando solicitar<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-0" hidden><p><strong>A) Passageiros, Ônibus, Reboque, Semirreboque e Outros</strong></p>
+<p>O licenciamento pode ser pago a partir de 1º de janeiro até o último dia do mês correspondente ao final da placa:</p>
+<table class="prazos"><caption>Prazos por final de placa — item A</caption><thead><tr><th scope="col">Final da placa</th><th scope="col">Prazo</th></tr></thead><tbody>
+<tr><td>1 e 2</td><td>até julho</td></tr><tr><td>3 e 4</td><td>até agosto</td></tr><tr><td>5 e 6</td><td>até setembro</td></tr><tr><td>7 e 8</td><td>até outubro</td></tr><tr><td>9</td><td>até novembro</td></tr><tr><td>0</td><td>até dezembro</td></tr></tbody></table>
+<p><strong>B) Caminhão e Caminhão-Trator</strong></p>
+<table class="prazos"><caption>Prazos por final de placa — item B</caption><thead><tr><th scope="col">Final da placa</th><th scope="col">Prazo</th></tr></thead><tbody>
+<tr><td>1 e 2</td><td>até setembro</td></tr><tr><td>3, 4 e 5</td><td>até outubro</td></tr><tr><td>6, 7 e 8</td><td>até novembro</td></tr><tr><td>9 e 0</td><td>até dezembro</td></tr></tbody></table>
+<p><strong>Importante:</strong> o licenciamento deve estar regularizado e o CRLV-e atualizado até o último dia do mês de vencimento, de acordo com o final da placa. A partir do primeiro dia do mês seguinte, o veículo só pode circular com o licenciamento atualizado. A circulação com o licenciamento vencido é infração de trânsito e está sujeita às penalidades e medidas administrativas previstas na legislação.</p></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-1">Licenciamento antecipado (opcional)<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-1" hidden><p>A antecipação é opcional e permite que o proprietário regularize o veículo antes do período previsto no calendário oficial de licenciamento. Para antecipar o licenciamento, é necessário:</p>
+<ul><li>ter quitado integralmente o IPVA do exercício vigente;</li><li>quitar eventuais débitos vinculados ao veículo, como multas e outras taxas;</li><li>o veículo ter sido licenciado nos anos anteriores;</li><li>o veículo não possuir restrições judiciais ou administrativas que impeçam o licenciamento;</li><li>o veículo estar emplacado com placas padrão Mercosul ou padrão cinza (3 letras).</li></ul>
+<p><strong>Atenção:</strong> se houver licenciamento de exercícios anteriores em aberto, será necessário regularizar primeiro os débitos pendentes.</p></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-2">Condições<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-2" hidden><ul><li>Siga o calendário de licenciamento anual de acordo com o final da placa do veículo, ou pague o licenciamento de forma antecipada.</li><li>O veículo não pode possuir restrições judiciais ou administrativas que impeçam o licenciamento.</li><li>É necessário quitar todos os débitos vinculados ao veículo, como IPVA, multas e outros.</li><li>O veículo deve estar emplacado com placa padrão Mercosul ou no modelo cinza com três letras.</li><li>Veículo movido a GNV: deve possuir Certificado de Segurança Veicular (CSV) válido para o exercício, emitido após inspeção em uma Instituição Técnica Licenciada (ITL).</li></ul></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-3">Onde solicitar<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-3" hidden><ul><li>Portal do Detran-SP.</li><li>Portal de Serviços da Senatran.</li><li>Aplicativo CNH do Brasil.</li><li>WhatsApp (assistente virtual ISA).</li></ul></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-4">Quem pode solicitar<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-4" hidden><p>Pessoa física.</p></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-5">Como fazer online<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-5" hidden><ol class="steps"><li><strong>Escolha como deseja realizar o serviço.</strong> No portal, clique em "Iniciar Serviço" e faça login com sua conta gov.br; ou converse com a assistente virtual pelo WhatsApp.</li>
+<li><strong>Selecione o veículo:</strong> "Meus veículos" ou "Veículos de outras pessoas".</li>
+<li><strong>Consulte os débitos do veículo.</strong> Para mais informações, clique em "Exibir detalhes".</li>
+<li><strong>Faça o pagamento</strong> com Pix (QR Code ou Pix Copia e Cola) pelo aplicativo do seu banco.</li>
+<li><strong>Aguarde a confirmação do pagamento</strong> e a atualização dos débitos.</li>
+<li><strong>Acesse o CRLV-e</strong> para acesso ou impressão no Portal Detran-SP, no aplicativo CNH do Brasil ou no Portal de Serviços da Senatran.</li></ol></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-6">Documentação necessária<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-6" hidden><p>Não é preciso apresentar documentos para solicitar esse serviço.</p></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-7">Quanto custa<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-7" hidden><p>Taxa de licenciamento: R$ 174,08. Forma de pagamento: via Pix; o QR Code é gerado durante a solicitação. Quite os débitos pendentes do veículo, se houver.</p></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-8">Prazo máximo<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-8" hidden><p>Após a confirmação do pagamento e a quitação de eventuais débitos, o CRLV-e é emitido e disponibilizado para acesso ou impressão.</p></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-9">Legislação<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-9" hidden><ul><li>Lei Estadual nº 13.296/08 (Lei Estadual do IPVA).</li><li>Resolução Contran 809/2020.</li><li>Código de Trânsito Brasileiro (CTB): artigos 128 e 131.</li><li>Lei Estadual nº 15.266/2013 (Lei de taxas): artigos 33 a 38.</li><li>Portaria Normativa DETRAN-SP nº 17.</li></ul></div></div><div class="acc-item"><h3 class="acc-h"><button type="button" class="acc-btn" aria-expanded="false" aria-controls="ac-10">Observação<svg class="chev" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></svg></button></h3><div class="acc-panel" id="ac-10" hidden><p>Licenciamento por determinação judicial: se o licenciamento do veículo decorrer de ordem judicial, a solicitação é feita pelo serviço Cumprir Ordem Judicial, com a apresentação do ofício, alvará ou ordem judicial.</p></div></div></div>
+      <p class="updated">Última atualização: 13 de outubro de 2026 · Conteúdo reproduzido do portal oficial em dezembro de 2026, apenas para estudo; consulte sempre o site oficial.</p>
+    </div>
+  </main>
+  <footer id="rodape" tabindex="-1">
+    <div class="container">
+      <h2 class="visually-hidden">Rodapé</h2>
+      <div class="foot-cols"><div><h2 id="ft-0">Serviços</h2><ul aria-labelledby="ft-0"><li><a href="#" data-sim>Veículos</a></li><li><a href="#" data-sim>Habilitação</a></li><li><a href="#" data-sim>Infrações</a></li><li><a href="#" data-sim>Educação</a></li></ul></div><div><h2 id="ft-1">Informações</h2><ul aria-labelledby="ft-1"><li><a href="#" data-sim>Institucional</a></li><li><a href="#" data-sim>Canais de comunicação</a></li><li><a href="#" data-sim>Transparência</a></li><li><a href="#" data-sim>Leilões</a></li></ul></div><div><h2 id="ft-2">Dados</h2><ul aria-labelledby="ft-2"><li><a href="#" data-sim>Sinistros (Infosiga)</a></li><li><a href="#" data-sim>Veículos</a></li><li><a href="#" data-sim>Habilitação</a></li><li><a href="#" data-sim>Infrações</a></li></ul></div><div><h2 id="ft-3">Regulação</h2><ul aria-labelledby="ft-3"><li><a href="#" data-sim>Normas</a></li><li><a href="#" data-sim>Participação Social</a></li><li><a href="#" data-sim>Regulados</a></li><li><a href="#" data-sim>Credenciados</a></li></ul></div></div>
+      <div class="foot-mid">
+        <p class="foot-logo">PORTAL<span>.PROTÓTIPO</span></p>
+        <ul class="foot-social" aria-label="Redes sociais (links simulados)"><li><a href="#" data-sim aria-label="Facebook">f</a></li><li><a href="#" data-sim aria-label="Instagram">ig</a></li><li><a href="#" data-sim aria-label="YouTube">yt</a></li><li><a href="#" data-sim aria-label="X">X</a></li><li><a href="#" data-sim aria-label="TikTok">tt</a></li><li><a href="#" data-sim aria-label="Threads">@</a></li><li><a href="#" data-sim aria-label="Flickr">fl</a></li><li><a href="#" data-sim aria-label="LinkedIn">in</a></li></ul>
+      </div>
+      <div class="foot-bottom">
+        <p>Protótipo acadêmico — UC Acessibilidade Digital, UNIFESP · Felipe Soares Calderaro e Isabella Maria Ribeiro · Layout inspirado no portal do DETRAN-SP</p>
+        <p><a href="sobre.html">Sobre o protótipo e decisões de acessibilidade</a></p>
+      </div>
+    </div>
+  </footer>
+  <a class="float-wpp" href="#" data-sim aria-label="Atendimento por WhatsApp (simulado)"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.5-4A8 8 0 1 1 9 19.5z"/><path d="M9 10c.5 2 2 3.5 4 4l1.2-1.2 2 1-1 1.8c-3.3-.3-6.3-3.3-6.6-6.6l1.8-1 1 2z"/></svg></a>
+  <div vw class="enabled">
+    <div vw-access-button class="active"></div>
+    <div vw-plugin-wrapper><div class="vw-plugin-top-wrapper"></div></div>
+  </div>
+  <script src="https://vlibras.gov.br/app/vlibras-plugin.js"></script>
+  <script>try { new window.VLibras.Widget('https://vlibras.gov.br/app'); } catch (e) {}</script>
+  <div id="status" class="visually-hidden" role="status" aria-live="polite"></div>
+  <dialog id="dlg-sim" aria-labelledby="dlg-sim-t">
+    <h2 id="dlg-sim-t">Conteúdo não incluído no protótipo</h2>
+    <p>Este protótipo cobre apenas a jornada do licenciamento anual: página inicial, carta de serviço, escolha do veículo (com uma lista fictícia de veículos) e CRLV-e fictício. Os demais links não levam a lugar nenhum.</p>
+    <div class="dialog-actions"><button type="button" class="btn" data-close>Fechar</button></div>
+  </dialog>
+  <dialog id="dlg-login" aria-labelledby="dlg-login-t" aria-describedby="dlg-login-d">
+    <h2 id="dlg-login-t">Etapa de login gov.br (não reproduzida)</h2>
+    <p id="dlg-login-d">No serviço real, aqui você entraria com sua conta gov.br — um sistema externo, fora do escopo da avaliação. O protótipo segue direto para a próxima etapa, como se o login tivesse sido feito.</p>
+    <div class="dialog-actions">
+      <a class="btn" href="licenciar-veiculo.html">Continuar para a escolha do veículo</a>
+      <button type="button" class="btn-outline" data-close>Fechar</button>
+    </div>
+  </dialog>
+  <script src="js/app.js"></script>
+</body>
+</html>

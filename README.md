@@ -1,4 +1,4 @@
-# E4 — Redesign acessível (protótipo acadêmico)
+# Redesign acessível Portal Trânsito (protótipo acadêmico)
 
 Protótipo navegável do redesign acessível da jornada do licenciamento anual de veículo (página inicial → página do serviço → escolha do veículo), feito na UC **Acessibilidade Digital (UNIFESP)** a partir da avaliação do portal do DETRAN-SP.
 

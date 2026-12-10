@@ -14,7 +14,6 @@ Protótipo navegável do redesign acessível da jornada do licenciamento anual d
 | Carta de serviço (P2) | `servico-licenciamento.html` | Trilha de navegação, H1, foco visível em "Iniciar Serviço", acordeão acessível, diálogo no lugar do login |
 | Escolha do veículo (P4) | `licenciar-veiculo.html` | "Meus Veículos" abre, na própria página, uma lista fictícia de veículos com a situação do pagamento: o primeiro leva à página final e os outros abrem um aviso. "Veículos de outras pessoas" abre um aviso. Nome em português e foco visível |
 | Licenciamento concluído (fictícia) | `licenciamento-concluido.html` | Situação "em dia e pago", pré-visualização do CRLV-e fictício e botões para baixar ou abrir o PDF |
-| Sobre | `sobre.html` | Relação entre achados do E2/E3 e decisões do redesign |
 
 A lista de veículos e a página final são fictícias e mostram um possível fim do fluxo. Não tivemos acesso às telas reais depois da escolha do veículo, então elas não fazem parte da avaliação do E2/E3. Os dados são genéricos e o PDF (`arquivos/crlv-e-2026-ficticio.pdf`) traz a marca "sem validade".
 

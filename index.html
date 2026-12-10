@@ -30,7 +30,7 @@
   <header class="site-header">
     <div class="container header-bar" style="position:relative">
       <button type="button" class="icon-btn menu-toggle" aria-expanded="false" aria-controls="menu-principal" aria-label="Menu" data-menu-toggle><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
-      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span><b>Portal</b><span class="light"> Trânsito</span><span class="visually-hidden"> — página inicial do protótipo</span></span></a>
+      <a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true"></span><span><span class="bold">Portal</span><span class="light"> Trânsito</span><span class="visually-hidden"> — página inicial do protótipo</span></span></a>
       <nav class="main-nav" id="menu-principal" aria-label="Menu principal" data-open="false">
         <ul>
           <li class="nav-item mega-item">
@@ -94,9 +94,9 @@
         <h1>O portal evoluiu<br>para facilitar sua vida!</h1>
         <p>Acesse, consulte e resolva tudo online, com segurança e agilidade.</p>
         <form class="pill-search" role="search" data-search aria-label="Pesquisar serviços">
-          <label for="busca-hero" class="visually-hidden">Pesquisar serviços</label>
-          <input type="search" id="busca-hero" name="q" placeholder="Pesquisar" autocomplete="off">
-          <button type="submit" aria-label="Pesquisar"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button>
+          <label for="busca-hero" class="search-label">Pesquisar serviços</label>
+          <div class="pill"><input type="search" id="busca-hero" name="q" placeholder="Ex.: licenciamento, CNH" autocomplete="off">
+          <button type="submit" aria-label="Pesquisar"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
         </form>
         <div class="hero-results" data-results aria-live="polite"></div>
       </div>
@@ -145,9 +145,9 @@
         <h2 id="h-faq">Perguntas Frequentes (FAQ)</h2>
         <p class="section-lead">Encontre respostas para as dúvidas mais frequentes sobre os serviços.</p>
         <form class="pill-search faq-search" role="search" aria-label="Buscar nas perguntas frequentes" data-faq-search>
-          <svg class="lead-ico" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
-          <label for="faq-busca" class="visually-hidden">Busque por palavras-chave nas perguntas frequentes</label>
-          <input type="search" id="faq-busca" placeholder="Busque por palavras-chave" autocomplete="off">
+          <label for="faq-busca" class="search-label">Buscar nas perguntas frequentes</label>
+          <div class="pill"><input type="search" id="faq-busca" placeholder="Ex.: alienação, placa, ITL" autocomplete="off">
+          <button type="submit" aria-label="Buscar nas perguntas frequentes"><svg class="" aria-hidden="true" focusable="false" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg></button></div>
         </form>
         <p class="visually-hidden" role="status" data-faq-count></p>
         <div class="tablist faq-tabs" role="tablist" aria-label="Categorias de perguntas"><button type="button" role="tab" class="tab faq-tab" id="ftab-veic" aria-selected="true" aria-controls="fpn-veic">Veículos</button><button type="button" role="tab" class="tab faq-tab" id="ftab-hab" aria-selected="false" aria-controls="fpn-hab" tabindex="-1">Habilitação</button><button type="button" role="tab" class="tab faq-tab" id="ftab-inf" aria-selected="false" aria-controls="fpn-inf" tabindex="-1">Infrações</button><button type="button" role="tab" class="tab faq-tab" id="ftab-edu" aria-selected="false" aria-controls="fpn-edu" tabindex="-1">Educação</button><button type="button" role="tab" class="tab faq-tab" id="ftab-jud" aria-selected="false" aria-controls="fpn-jud" tabindex="-1">Demandas Judiciais</button><button type="button" role="tab" class="tab faq-tab" id="ftab-lei" aria-selected="false" aria-controls="fpn-lei" tabindex="-1">Leilões</button><button type="button" role="tab" class="tab faq-tab" id="ftab-out" aria-selected="false" aria-controls="fpn-out" tabindex="-1">Outros Assuntos</button></div>
@@ -171,7 +171,7 @@
           <h2 id="h-redes">Acompanhe nossas redes sociais</h2>
           <p class="section-lead">Já acessou nossas redes sociais? Você pode nos seguir para ficar por dentro de todas as novidades, notícias e eventos importantes para você.</p>
         </div>
-        <div class="apps"><a href="#" data-sim><span>Disponível no</span><b>Google Play</b></a><a href="#" data-sim><span>Baixar na</span><b>App Store</b></a></div>
+        <div class="apps"><a href="#" data-sim><span>Disponível no</span><span class="store">Google Play</span></a><a href="#" data-sim><span>Baixar na</span><span class="store">App Store</span></a></div>
       </div>
     </section>
   </main>
@@ -181,7 +181,7 @@
       <div class="foot-cols"><div><h2 id="ft-0">Serviços</h2><ul aria-labelledby="ft-0"><li><a href="#" data-sim>Veículos</a></li><li><a href="#" data-sim>Habilitação</a></li><li><a href="#" data-sim>Infrações</a></li><li><a href="#" data-sim>Educação</a></li></ul></div><div><h2 id="ft-1">Informações</h2><ul aria-labelledby="ft-1"><li><a href="#" data-sim>Institucional</a></li><li><a href="#" data-sim>Canais de comunicação</a></li><li><a href="#" data-sim>Transparência</a></li><li><a href="#" data-sim>Leilões</a></li></ul></div><div><h2 id="ft-2">Dados</h2><ul aria-labelledby="ft-2"><li><a href="#" data-sim>Sinistros (Infosiga)</a></li><li><a href="#" data-sim>Veículos</a></li><li><a href="#" data-sim>Habilitação</a></li><li><a href="#" data-sim>Infrações</a></li></ul></div><div><h2 id="ft-3">Regulação</h2><ul aria-labelledby="ft-3"><li><a href="#" data-sim>Normas</a></li><li><a href="#" data-sim>Participação Social</a></li><li><a href="#" data-sim>Regulados</a></li><li><a href="#" data-sim>Credenciados</a></li></ul></div></div>
       <div class="foot-mid">
         <p class="foot-logo">PORTAL<span>.PROTÓTIPO</span></p>
-        <ul class="foot-social" aria-label="Redes sociais (links simulados)"><li><a href="#" data-sim aria-label="Facebook">f</a></li><li><a href="#" data-sim aria-label="Instagram">ig</a></li><li><a href="#" data-sim aria-label="YouTube">yt</a></li><li><a href="#" data-sim aria-label="X">X</a></li><li><a href="#" data-sim aria-label="TikTok">tt</a></li><li><a href="#" data-sim aria-label="Threads">@</a></li><li><a href="#" data-sim aria-label="Flickr">fl</a></li><li><a href="#" data-sim aria-label="LinkedIn">in</a></li></ul>
+        <ul class="foot-social" aria-label="Redes sociais (links simulados)"><li><a href="#" data-sim>Facebook</a></li><li><a href="#" data-sim>Instagram</a></li><li><a href="#" data-sim>YouTube</a></li><li><a href="#" data-sim>X</a></li><li><a href="#" data-sim>TikTok</a></li><li><a href="#" data-sim>Threads</a></li><li><a href="#" data-sim>Flickr</a></li><li><a href="#" data-sim>LinkedIn</a></li></ul>
       </div>
       <div class="foot-bottom">
         <p>Protótipo acadêmico — UC Acessibilidade Digital, UNIFESP · Felipe Soares Calderaro e Isabella Maria Ribeiro · Layout inspirado no portal do DETRAN-SP</p>

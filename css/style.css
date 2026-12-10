@@ -59,7 +59,7 @@ h1, h2, h3 { color: var(--title); line-height: 1.2; }
 .header-bar { display: flex; align-items: center; gap: 1rem; min-height: 5rem; }
 .brand { display: flex; align-items: center; gap: .55rem; color: var(--title); text-decoration: none; font-size: 1.55rem; letter-spacing: -.02em; margin-right: auto; }
 .brand-mark { width: 2.4rem; height: 2.4rem; border-radius: 8px; background: linear-gradient(135deg, #2f7fd6, #0b4f9c 55%, #083b75); flex: none; }
-.brand b { font-weight: 700; }
+.brand .bold { font-weight: 700; }
 .brand span.light { font-weight: 300; }
 
 .main-nav > ul { list-style: none; margin: 0; padding: 0; display: flex; gap: .4rem; }
@@ -108,7 +108,10 @@ h1, h2, h3 { color: var(--title); line-height: 1.2; }
 .hero { display: grid; grid-template-columns: 1.2fr 1fr; align-items: center; gap: 2rem; padding-block: 3.5rem 3rem; }
 .hero h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); font-weight: 400; margin: 0 0 .75rem; letter-spacing: -.01em; }
 .hero p { color: var(--muted); margin: 0 0 1.75rem; }
-.pill-search { display: flex; align-items: center; border: 1px solid var(--border); border-radius: 999px; padding: .2rem .4rem .2rem 1.25rem; max-width: 47rem; background: var(--bg); }
+.pill-search { max-width: 47rem; }
+/* rótulo visível acima do campo (AMAWeb / WCAG 3.3.2); a borda arredondada fica só em .pill */
+.pill-search .search-label { display: block; margin: 0 0 .4rem; font-weight: 600; font-size: .95rem; color: var(--text); }
+.pill-search .pill { display: flex; align-items: center; border: 1px solid var(--border); border-radius: 999px; padding: .2rem .4rem .2rem 1.25rem; background: var(--bg); }
 .pill-search input { flex: 1; min-width: 0; border: 0; font: inherit; font-size: .95rem; padding: .55rem 0; background: none; color: var(--text); }
 .pill-search input:focus-visible { box-shadow: none; outline-offset: 6px; }
 .pill-search button { border: 0; background: none; width: 2.5rem; height: 2.5rem; border-radius: 50%; color: var(--muted); cursor: pointer; display: grid; place-items: center; }
@@ -170,7 +173,7 @@ h1, h2, h3 { color: var(--title); line-height: 1.2; }
 .social a { display: inline-flex; align-items: center; gap: .45rem; border: 1px solid var(--border); border-radius: 999px; padding: .45rem .9rem; color: var(--text); text-decoration: none; font-size: .9rem; }
 .apps { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.25rem; }
 .apps a { display: inline-flex; flex-direction: column; background: #000; color: #fff; border-radius: 8px; padding: .4rem 1rem; text-decoration: none; font-size: .7rem; line-height: 1.2; }
-.apps a b { font-size: 1rem; }
+.apps a .store { font-size: 1rem; font-weight: 700; }
 :root[data-contraste="alto"] .apps a { border: 2px solid #fff; }
 
 /* ---------- Páginas de serviço (C3) ---------- */
@@ -279,8 +282,7 @@ body { font-size: .9375rem; }
 .news-card .thumb { height: 8.5rem; background: linear-gradient(135deg, #c9d3df, #8fa0b5); }
 .news-card h3 { font-size: 1rem; font-weight: 600; margin: .35rem 0 .5rem; color: var(--title); }
 .kicker { display: inline-block; font-size: .7rem; font-weight: 700; letter-spacing: .04em; color: var(--brand-dark); background: var(--soft-blue); border-radius: 6px; padding: .1rem .45rem; }
-.faq-search { max-width: none; margin: 1rem 0 1.25rem; gap: .6rem; }
-.faq-search .lead-ico { width: 1.1rem; height: 1.1rem; color: var(--muted); }
+.faq-search { max-width: none; margin: 1rem 0 1.25rem; }
 .faq-tabs .tab { flex: 0 0 auto; font-size: .95rem; padding: .6rem .9rem; }
 .acc { display: grid; gap: .75rem; margin-top: 1.25rem; }
 .acc-item { border: 1px solid var(--line); border-radius: 14px; background: var(--bg); box-shadow: 0 1px 6px rgb(0 0 0 / .05); }
@@ -311,7 +313,7 @@ body { font-size: .9375rem; }
 .foot-logo span { font-weight: 300; }
 .foot-social { display: flex; flex-wrap: wrap; gap: .4rem; }
 .foot-social li { margin: 0; }
-.foot-social a { display: grid; place-items: center; min-width: 2.4rem; height: 2.4rem; border-radius: 50%; font-size: .8rem; font-weight: 700; }
+.foot-social a { display: inline-flex; align-items: center; min-height: 2.4rem; padding: 0 .5rem; font-size: .9rem; }
 .float-wpp { position: fixed; right: 1.25rem; bottom: 1.25rem; width: 3.5rem; height: 3.5rem; border-radius: 50%; background: #1e7e45; color: #fff; display: grid; place-items: center; box-shadow: 0 4px 14px rgb(0 0 0 / .25); z-index: 90; }
 .float-wpp svg { width: 1.7rem; height: 1.7rem; }
 @media (max-width: 64em) {
@@ -457,9 +459,11 @@ main:focus-visible, footer:focus-visible { outline: none; box-shadow: none !impo
 .status-ok .ok-ico svg { width: 1.5rem; height: 1.5rem; }
 .svc-body .status-ok h2 { margin: .3rem 0 .4rem; font-size: 1.4rem; font-weight: 600; }
 .status-ok p { margin: 0; }
-.resumo { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem 1.5rem; margin: .25rem 0 0; padding-top: 1rem; border-top: 1px solid #a9d3b7; }
-.resumo dt { font-size: .8rem; font-weight: 600; color: var(--muted); }
-.resumo dd { margin: .1rem 0 0; font-weight: 700; color: var(--title); }
+.resumo { grid-column: 1 / -1; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: .9rem 1.5rem; margin: .25rem 0 0; padding-top: 1rem; border-top: 1px solid #a9d3b7; list-style: none; padding-left: 0; }
+.resumo li, .doc-grid li { margin: 0; }
+.resumo .k, .doc-grid .k { display: block; }
+.resumo .k { font-size: .8rem; font-weight: 600; color: var(--muted); }
+.resumo .v { display: block; margin: .1rem 0 0; font-weight: 700; color: var(--title); }
 .doc-actions { display: flex; flex-wrap: wrap; gap: .75rem; margin: 1rem 0; }
 .doc-actions .btn, .doc-actions .btn-outline { display: inline-flex; align-items: center; gap: .5rem; }
 .doc-actions svg { width: 1.2rem; height: 1.2rem; flex: none; }
@@ -468,16 +472,18 @@ main:focus-visible, footer:focus-visible { outline: none; box-shadow: none !impo
 .doc-preview figcaption { font-size: .9rem; color: var(--muted); margin: 0 0 1rem; text-align: center; }
 .doc-paper { position: relative; overflow: hidden; max-width: 46rem; margin-inline: auto; background: #fff; color: #1d2522; border: 1px solid #8a939b; box-shadow: 0 4px 18px rgb(0 0 0 / .12); padding: clamp(1rem, 3vw, 2.25rem); font-size: .875rem; }
 .doc-wm { position: absolute; inset: 0; display: grid; place-items: center; pointer-events: none; font-size: clamp(1.75rem, 7vw, 4rem); font-weight: 800; color: rgb(160 20 20 / .1); transform: rotate(-24deg); white-space: nowrap; }
+/* texto da marca d'água no CSS: é decorativo e o aviso "sem validade" já está na tarja do documento */
+.doc-wm::before { content: "SEM VALIDADE"; }
 .doc-tarja { position: relative; background: #8a1c1c; color: #fff; font-weight: 700; text-align: center; font-size: .78rem; letter-spacing: .05em; text-transform: uppercase; padding: .4rem; margin: 0 0 1rem; border-radius: 4px; }
 .svc-body .doc-title { font-size: 1.2rem; margin: 0 0 .2rem; color: #111414; }
 .doc-sub { margin: 0 0 1rem; color: #4f5660; font-size: .8rem; }
 .doc-sec { font-size: .85rem; text-transform: uppercase; letter-spacing: .04em; margin: 1.1rem 0 .4rem; color: #00407f; }
-.doc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; border-top: 1px solid #8a939b; border-left: 1px solid #8a939b; }
-.doc-grid > div { border-right: 1px solid #8a939b; border-bottom: 1px solid #8a939b; padding: .4rem .6rem; min-width: 0; }
+.doc-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 0; padding: 0; list-style: none; border-top: 1px solid #8a939b; border-left: 1px solid #8a939b; }
+.doc-grid > li { border-right: 1px solid #8a939b; border-bottom: 1px solid #8a939b; padding: .4rem .6rem; min-width: 0; }
 .doc-grid .w2 { grid-column: span 2; }
 .doc-grid .w3 { grid-column: 1 / -1; }
-.doc-grid dt { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: #4f5660; }
-.doc-grid dd { margin: .1rem 0 0; font-weight: 600; overflow-wrap: anywhere; }
+.doc-grid .k { font-size: .68rem; font-weight: 700; text-transform: uppercase; letter-spacing: .03em; color: #4f5660; }
+.doc-grid .v { display: block; margin: .1rem 0 0; font-weight: 600; overflow-wrap: anywhere; }
 .doc-obs { position: relative; margin: 1.2rem 0 0; font-size: .8rem; color: #3a3f51; }
 .doc-next { margin: 2rem 0 0; }
 
